@@ -43,3 +43,38 @@ Bài thực hành triển khai hệ thống bảo mật mạng sử dụng pfSen
 
 ## 7. Ghi chú
 Bài thực hành được thực hiện trong môi trường máy ảo phục vụ học tập và nghiên cứu bảo mật mạng.
+## 7. Hình ảnh thực hành pfSense & Snort
+
+### Bước 1: Cấu hình WAN, LAN và DMZ
+![Cấu hình mạng pfSense](01-pfsense-network-interfaces.png)
+
+### Bước 2: Khởi chạy HTTP Server trên Debian
+![Debian HTTP Server](02-debian-http-server.png)
+
+### Bước 3: Cấu hình Firewall pfSense
+![pfSense Firewall](03-pfsense-firewall-rule.png)
+
+### Bước 4: Cài đặt Snort
+![Cài đặt Snort](04-snort-installation.png)
+
+### Bước 5: Tạo quy tắc Snort
+![Snort Rules](05-snort-rules-setup.png)
+
+### Bước 6: Cấu hình Snort
+![Snort Configuration](06-snort-configuration.png)
+
+### Bước 7: Kiểm tra cấu hình Snort
+![Snort Validation](07-snort-config-validation.png)
+
+### Bước 8: Thử nghiệm Inline IPS và ghi nhận lỗi Netmap
+![Netmap Error](08-inline-ips-error.png)
+
+### Bước 9: Kiểm tra kết nối Telnet và HTTP
+![Telnet HTTP Tests](09-telnet-port-tests.png)
+
+### Bước 10: Kiểm tra quét cổng TCP
+![Port Scan Test](10-port-scan-test.png)
+
+### Bước 11: Quan sát cảnh báo Snort
+![Snort Alerts](11-snort-portscan-alerts.png)
+
