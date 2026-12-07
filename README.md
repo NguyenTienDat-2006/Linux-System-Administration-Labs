@@ -23,13 +23,22 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 
 [Xem bài thực hành DNS](02-DNS-BIND9/README.md)
 
+### 03. DHCP Server
+- Cài đặt và cấu hình ISC DHCP Server trên Debian Linux.
+- Thiết lập dải IP động 192.168.100.100 - 192.168.100.200.
+- Chỉ định card mạng ens33 cung cấp dịch vụ DHCP.
+- Cấu hình Windows XP nhận địa chỉ IP tự động.
+- Kiểm tra cấp phát thành công IP 192.168.100.100.
+
+[Xem bài thực hành DHCP](03-DHCP-Server/README.md)
+
 ## Công nghệ sử dụng
 - Debian Linux
 - Windows XP
 - VMware Workstation
 - Samba
 - BIND9
-- TCP/IP, DNS, SMB
+- TCP/IP, DNS, SMB, DHCP
 
 ## Mục đích
 Lưu trữ tài liệu cấu hình, lệnh thực hành và hình ảnh minh chứng nhằm xây dựng portfolio phục vụ ứng tuyển thực tập Network/System Administrator.
