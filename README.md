@@ -64,6 +64,18 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 
 [Xem bài thực hành Email Server](06-Email-Server/README.md)
 
+### 07. Network Security Lab – pfSense & Snort IPS
+
+- Triển khai mô hình mạng WAN, LAN và DMZ trong VMware Workstation.
+- Cấu hình tường lửa pfSense để quản lý lưu lượng mạng.
+- Cài đặt và cấu hình Snort IDS/IPS.
+- Xây dựng quy tắc giám sát truy cập Telnet (23), HTTP (80) và quét cổng TCP.
+- Thực hiện kiểm tra kết nối từ Windows XP đến Debian Web Server.
+- Phân tích cảnh báo Snort và khắc phục sự cố cấu hình Inline IPS/Netmap.
+- Ghi nhận lỗi Netmap; chưa xác nhận IPS chặn ổn định toàn bộ lưu lượng.
+
+[Xem bài thực hành pfSense & Snort](07-pfSense-Snort-IPS/README.md)
+
 ## Công nghệ sử dụng
 - Debian Linux
 - Windows XP
@@ -79,6 +91,10 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 - Dovecot
 - SMTP, IMAP, POP3
 - Mailutils
+- pfSense
+- Snort IDS/IPS
+- Firewall Rules
+- Network Segmentation (WAN/LAN/DMZ)
 
 ## Mục đích
 Lưu trữ tài liệu cấu hình, lệnh thực hành và hình ảnh minh chứng nhằm xây dựng portfolio phục vụ ứng tuyển thực tập Network/System Administrator.
