@@ -1,0 +1,5 @@
+drop (gid:122; sid:1; rev:1; msg:"CHAN IPS: Phat hien va chan quet cong Nmap TCP Portscan!";)
+
+drop tcp 192.168.10.0/24 any -> 192.168.20.0/24 23 (msg:"CHAN IPS: Ngan chan truy cap Telnet (Port 23)!"; sid:1000003; rev:1;)
+
+drop tcp 192.168.10.0/24 any -> 192.168.20.0/24 80 (msg:"CHAN IPS: Ngan chan ket noi HTTP (Port 80)!"; sid:1000004; rev:1;)
