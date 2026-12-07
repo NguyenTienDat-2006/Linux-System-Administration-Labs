@@ -25,3 +25,19 @@ khả năng truy cập từ Windows XP.
 Windows XP đã truy cập được http://abc.com
 và hiển thị nội dung:
 Welcome to Client 1 Public Site.
+## 5. Hình ảnh thực hành Apache2
+
+### Bước 1: Cài đặt Apache2
+![Cài đặt Apache2](apache2-screenshots/01-install-apache2.png)
+
+### Bước 2: Khởi động dịch vụ và tạo thư mục Web
+![Các lệnh cấu hình Apache2](apache2-screenshots/02-apache2-setup-commands.png)
+
+### Bước 3: Cấu hình VirtualHost abc.com
+![VirtualHost Configuration](apache2-screenshots/03-virtualhost-configuration.png)
+
+### Bước 4: Tạo trang index.html
+![HTML Page](apache2-screenshots/04-index-html.png)
+
+### Bước 5: Kiểm tra Web từ Windows XP
+![Windows XP Browser](apache2-screenshots/05-windows-xp-browser.png)
