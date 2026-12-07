@@ -15,7 +15,7 @@ tên miền thuận và nghịch trong mạng nội bộ.
 ![Cài đặt BIND9](dns-screenshots/1-bind9-install.png)
 
 ### Bước 2: Khai báo DNS Zone
-![Khai báo DNS Zone](dns-screenshots/2-named-conf-local.png)
+![Khai báo DNS Zone](dns-screenshots/2-named-còn-local.png)
 
 ### Bước 3: Tạo các file cấu hình DNS
 ![Các lệnh cấu hình](dns-screenshots/3-configuration-commands.png)
