@@ -31,6 +31,15 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 - Kiểm tra cấp phát thành công IP 192.168.100.100.
 
 [Xem bài thực hành DHCP](03-DHCP-Server/README.md)
+### 04. Apache2 Web Server
+
+- Cài đặt và cấu hình Apache2 trên Debian Linux.
+- Thiết lập VirtualHost cho tên miền abc.com.
+- Tạo trang Web HTML và cấu hình thư mục DocumentRoot.
+- Kích hoạt website và kiểm tra truy cập từ Windows XP.
+- Thực hành triển khai dịch vụ HTTP trong môi trường VMware.
+
+[Xem bài thực hành Apache2](04-Apache2-Web-Server/README.md)
 
 ## Công nghệ sử dụng
 - Debian Linux
@@ -39,6 +48,8 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 - Samba
 - BIND9
 - TCP/IP, DNS, SMB, DHCP
+- Apache2
+- HTTP
 
 ## Mục đích
 Lưu trữ tài liệu cấu hình, lệnh thực hành và hình ảnh minh chứng nhằm xây dựng portfolio phục vụ ứng tuyển thực tập Network/System Administrator.
