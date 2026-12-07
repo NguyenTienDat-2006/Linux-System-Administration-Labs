@@ -41,6 +41,17 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 
 [Xem bài thực hành Apache2](04-Apache2-Web-Server/README.md)
 
+### 05. FTP Server (vsftpd)
+
+- Cài đặt và cấu hình vsftpd trên Debian Linux.
+- Tạo tài khoản ftp_user và thiết lập quyền truy cập FTP.
+- Tạo và phân quyền thư mục upload.
+- Cấu hình chroot để giới hạn phạm vi truy cập của người dùng.
+- Đăng nhập FTP từ Windows XP bằng tài khoản ftp_user.
+- Kiểm tra tệp kiemtra.txt trên FTP Server.
+
+[Xem bài thực hành FTP](05-FTP-vsftpd/README.md)
+
 ## Công nghệ sử dụng
 - Debian Linux
 - Windows XP
@@ -50,6 +61,8 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 - TCP/IP, DNS, SMB, DHCP
 - Apache2
 - HTTP
+- vsftpd
+- FTP
 
 ## Mục đích
 Lưu trữ tài liệu cấu hình, lệnh thực hành và hình ảnh minh chứng nhằm xây dựng portfolio phục vụ ứng tuyển thực tập Network/System Administrator.
