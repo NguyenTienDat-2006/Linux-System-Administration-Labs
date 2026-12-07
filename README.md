@@ -52,6 +52,18 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 
 [Xem bài thực hành FTP](05-FTP-vsftpd/README.md)
 
+### 06. Email Server (Postfix & Dovecot)
+
+- Cài đặt và cấu hình Postfix trên Debian Linux.
+- Cài đặt Dovecot với các thành phần IMAP và POP3.
+- Cấu hình tên miền email nội bộ sict.lab.
+- Tạo tài khoản người dùng sv1 và sv2.
+- Thực hành gửi và nhận email nội bộ trên Debian.
+- Kiểm tra gửi email từ Windows XP qua SMTP.
+- Xác nhận email được lưu trong mailbox trên Debian.
+
+[Xem bài thực hành Email Server](06-Email-Server/README.md)
+
 ## Công nghệ sử dụng
 - Debian Linux
 - Windows XP
@@ -63,6 +75,10 @@ Các bài lab được thực hiện trong quá trình học chuyên ngành An t
 - HTTP
 - vsftpd
 - FTP
+- Postfix
+- Dovecot
+- SMTP, IMAP, POP3
+- Mailutils
 
 ## Mục đích
 Lưu trữ tài liệu cấu hình, lệnh thực hành và hình ảnh minh chứng nhằm xây dựng portfolio phục vụ ứng tuyển thực tập Network/System Administrator.
